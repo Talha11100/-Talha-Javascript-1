@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First JavaScript Assignment</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        #navBG,
+        #footerBG {
+            background-color: rgb(29 53 87);
+        }
+
+        .border1 {
+            border: 1px solid rgb(202, 197, 197);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark" id="navBG">
+            <div class="container">
+                <a class="navbar-brand" href="#">Assignments</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Chapter 1 - 7</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <!-- Main Heading -->
+        <div class="container">
+            <div class="row my-4">
+                <div class="col text-center">
+                    <h4>Chapter # 1 - 7 | Introduction to JavaScript | Data Types | Alert | Arithmetic Operators </h4>
+                    <hr>
+                </div>
+            </div>
+        </div>
+        <!-- Hero Section -->
+        <div class="container">
+            <div class="row border1 my-5">
+                <div class="col text-center my-3">
+                    <button class="btn btn-danger my-1" id="alertName">Alert Name</button>
+                    <button class="btn btn-danger my-1" id="alertNumbers">Alert Number</button>
+                    <button class="btn btn-danger my-1" id="showVariableNames">Show Variable Names</button>
+                    <button class="btn btn-danger my-1" id="showCamelCase">Show camelCase Examples</button>
+                    <button class="btn btn-danger my-1" id="sum2Numbers">Sum 2 Numbers</button>
+                    <button class="btn btn-danger my-1" id="subtract2Numbers">Subtract 2 Numbers</button>
+                    <button class="btn btn-danger my-1" id="multiply2Numbers">Multiply 2 Numbers</button>
+                    <button class="btn btn-danger my-1" id="divide2Numbers">Divide 2 Numbers</button>
+                    <button class="btn btn-danger my-1" id="calculateSomeNumbers">Calculate Some Numbers</button>
+                </div>
+            </div>
+        </div>
+        <!-- Original Statement Section -->
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h4 class="text-center">Original Statement</h4>
+                </div>
+            </div>
+            <div class="row border1">
+                <div class="col py-4 text-center" id="orgStatement">
+
+                </div>
+            </div>
+            <div class="row">
+                <div class="col text-center my-3">
+                    <button class="btn btn-outline-dark" id="clearStatement">Clear Statement</button>
+                </div>
+            </div>
+        </div>
+        <!-- Output / Result Section -->
+        <div class="container">
+            <div class="row mt-5">
+                <div class="col text-center">
+                    <h4>Output / Result</h4>
+                </div>
+            </div>
+            <div class="row border1">
+                <div class="col py-4" id="output/Result">
+
+                </div>
+            </div>
+            <div class="row">
+                <div class="col text-center my-3">
+                    <button class="btn btn-outline-dark" id="clearOutput">Clear Output</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer Section-->
+    <footer class="mt-5" id="footerBG">
+        <div class="container">
+            <div>
+                <p class="text-white text-center py-2 mb-0">&copy; 2026. Assignments By
+                    <strong>www.umairahmad.net</strong>
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
